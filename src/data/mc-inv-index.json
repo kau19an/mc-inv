@@ -1,5 +1,5 @@
 {
-  "release": "26.3",
+  "release": "26.4",
   "tabs": [
     {
       "id": "building_blocks",
@@ -274,11 +274,11 @@
       "en": "Axolotl Spawn Egg"
     },
     "azalea": {
-      "pt": "Azaléia",
+      "pt": "Azaleia",
       "en": "Azalea"
     },
     "azalea_leaves": {
-      "pt": "Folhas de Azaléia",
+      "pt": "Folhas de Azaleia",
       "en": "Azalea Leaves"
     },
     "azure_bluet": {
@@ -1246,23 +1246,23 @@
       "en": "Chipped Anvil"
     },
     "chiseled_bookshelf": {
-      "pt": "Estante Talhada",
+      "pt": "Estante Cinzelada",
       "en": "Chiseled Bookshelf"
     },
     "chiseled_cinnabar": {
-      "pt": "Cinábrio Talhado",
+      "pt": "Cinábrio Cinzelado",
       "en": "Chiseled Cinnabar"
     },
     "chiseled_copper": {
-      "pt": "Cobre Talhado",
+      "pt": "Cobre Cinzelado",
       "en": "Chiseled Copper"
     },
     "chiseled_deepslate": {
-      "pt": "Ardosiabissal Talhada",
+      "pt": "Ardosiabissal Cinzelada",
       "en": "Chiseled Deepslate"
     },
     "chiseled_nether_bricks": {
-      "pt": "Tijolos do Nether Talhados",
+      "pt": "Tijolos do Nether Cinzelados",
       "en": "Chiseled Nether Bricks"
     },
     "chiseled_packed_ice": {
@@ -1270,23 +1270,23 @@
       "en": "Chiseled Packed Ice"
     },
     "chiseled_polished_blackstone": {
-      "pt": "Pedra-Negra Polida Talhada",
+      "pt": "Pedra-Negra Polida Cinzelada",
       "en": "Chiseled Polished Blackstone"
     },
     "chiseled_quartz_block": {
-      "pt": "Bloco de Quartzo Talhado",
+      "pt": "Bloco de Quartzo Cinzelado",
       "en": "Chiseled Quartz Block"
     },
     "chiseled_red_sandstone": {
-      "pt": "Arenito Vermelho Talhado",
+      "pt": "Arenito Vermelho Cinzelado",
       "en": "Chiseled Red Sandstone"
     },
     "chiseled_resin_bricks": {
-      "pt": "Tijolos de Resina Talhados",
+      "pt": "Tijolos de Resina Cinzelados",
       "en": "Chiseled Resin Bricks"
     },
     "chiseled_sandstone": {
-      "pt": "Arenito Talhado",
+      "pt": "Arenito Cinzelado",
       "en": "Chiseled Sandstone"
     },
     "chiseled_soulshale": {
@@ -1294,19 +1294,19 @@
       "en": "Chiseled Soulshale"
     },
     "chiseled_stone_bricks": {
-      "pt": "Tijolos de Pedra Talhados",
+      "pt": "Tijolos de Pedra Cinzelados",
       "en": "Chiseled Stone Bricks"
     },
     "chiseled_sulfur": {
-      "pt": "Enxofre Talhado",
+      "pt": "Enxofre Cinzelado",
       "en": "Chiseled Sulfur"
     },
     "chiseled_tuff": {
-      "pt": "Tufo Talhado",
+      "pt": "Tufo Cinzelado",
       "en": "Chiseled Tuff"
     },
     "chiseled_tuff_bricks": {
-      "pt": "Tijolos de Tufo Talhados",
+      "pt": "Tijolos de Tufo Cinzelados",
       "en": "Chiseled Tuff Bricks"
     },
     "chorus_flower": {
@@ -1474,7 +1474,7 @@
       "en": "Conduit"
     },
     "cooked_beef": {
-      "pt": "Filé",
+      "pt": "Bife",
       "en": "Steak"
     },
     "cooked_chicken": {
@@ -2446,7 +2446,7 @@
       "en": "Explorer Pottery Sherd"
     },
     "exposed_chiseled_copper": {
-      "pt": "Cobre Talhado Exposto",
+      "pt": "Cobre Cinzelado Exposto",
       "en": "Exposed Chiseled Copper"
     },
     "exposed_copper": {
@@ -2618,11 +2618,11 @@
       "en": "Flower Pot"
     },
     "flowering_azalea": {
-      "pt": "Azaléia Florida",
+      "pt": "Azaleia Florida",
       "en": "Flowering Azalea"
     },
     "flowering_azalea_leaves": {
-      "pt": "Folhas de Azaléia Florida",
+      "pt": "Folhas de Azaleia Florida",
       "en": "Flowering Azalea Leaves"
     },
     "follow_action": {
@@ -3178,7 +3178,7 @@
       "en": "Icicle"
     },
     "infested_chiseled_stone_bricks": {
-      "pt": "Tijolos de Pedra Talhados Infestados",
+      "pt": "Tijolos de Pedra Cinzelados Infestados",
       "en": "Infested Chiseled Stone Bricks"
     },
     "infested_cobblestone": {
@@ -4606,7 +4606,7 @@
       "en": "Oxeye Daisy"
     },
     "oxidized_chiseled_copper": {
-      "pt": "Cobre Talhado Oxidado",
+      "pt": "Cobre Cinzelado Oxidado",
       "en": "Oxidized Chiseled Copper"
     },
     "oxidized_copper": {
@@ -6350,7 +6350,7 @@
       "en": "Snowball"
     },
     "snowy_village_map": {
-      "pt": "Mapa de Vila da Planície Nevada",
+      "pt": "Mapa de Vila Nevada",
       "en": "Snowy Village Map"
     },
     "soul_campfire": {
@@ -7134,7 +7134,7 @@
       "en": "Water Bucket"
     },
     "waxed_chiseled_copper": {
-      "pt": "Cobre Talhado Encerado",
+      "pt": "Cobre Cinzelado Encerado",
       "en": "Waxed Chiseled Copper"
     },
     "waxed_copper_bars": {
@@ -7194,7 +7194,7 @@
       "en": "Waxed Cut Copper Stairs"
     },
     "waxed_exposed_chiseled_copper": {
-      "pt": "Cobre Talhado Exposto Encerado",
+      "pt": "Cobre Cinzelado Exposto Encerado",
       "en": "Waxed Exposed Chiseled Copper"
     },
     "waxed_exposed_copper": {
@@ -7262,7 +7262,7 @@
       "en": "Waxed Lightning Rod"
     },
     "waxed_oxidized_chiseled_copper": {
-      "pt": "Cobre Talhado Oxidado Encerado",
+      "pt": "Cobre Cinzelado Oxidado Encerado",
       "en": "Waxed Oxidized Chiseled Copper"
     },
     "waxed_oxidized_copper": {
@@ -7326,7 +7326,7 @@
       "en": "Waxed Oxidized Lightning Rod"
     },
     "waxed_weathered_chiseled_copper": {
-      "pt": "Cobre Talhado Desgastado Encerado",
+      "pt": "Cobre Cinzelado Desgastado Encerado",
       "en": "Waxed Weathered Chiseled Copper"
     },
     "waxed_weathered_copper": {
@@ -7398,7 +7398,7 @@
       "en": "Weak Roots"
     },
     "weathered_chiseled_copper": {
-      "pt": "Cobre Talhado Desgastado",
+      "pt": "Cobre Cinzelado Desgastado",
       "en": "Weathered Chiseled Copper"
     },
     "weathered_copper": {
