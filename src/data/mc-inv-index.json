@@ -1,5 +1,5 @@
 {
-  "release": "26.4",
+  "release": "26.4.1",
   "tabs": [
     {
       "id": "building_blocks",
@@ -2614,7 +2614,7 @@
       "en": "Flower Charge Banner Pattern"
     },
     "flower_pot": {
-      "pt": "Vaso de Flores",
+      "pt": "Vaso de Flor",
       "en": "Flower Pot"
     },
     "flowering_azalea": {
